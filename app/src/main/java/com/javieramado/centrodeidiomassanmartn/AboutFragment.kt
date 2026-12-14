@@ -17,7 +17,7 @@ class AboutFragment : Fragment() {
                 .setSubTitle("Android Developer")
                 .setAppIcon(R.mipmap.ic_launcher_round)
                 .setAppName(R.string.app_name)
-                .addGitHubLink("KamiKeys")
+                .addGitHubLink("ren-mura")
                 .addTwitterLink("JavierAmadoM")
                 .addInstagramLink("javieramadom")
                 .addLinkedInLink("https://www.linkedin.com/in/javier-miguel-amado/")

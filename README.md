@@ -1,9 +1,9 @@
 # Centro-de-Idiomas-San-Martin  
-[![GitHub release](https://img.shields.io/github/release/KamiKeys/Centro-de-Idiomas-San-Martin.svg)]()
-[![GitHub last commit](https://img.shields.io/github/last-commit/KamiKeys/Centro-de-Idiomas-San-Martin.svg)]()
-[![GitHub issues](https://img.shields.io/github/issues/KamiKeys/Centro-de-Idiomas-San-Martin.svg)]()
-[![GitHub stars](https://img.shields.io/github/stars/KamiKeys/Centro-de-Idiomas-San-Martin.svg)]()
-[![GitHub forks](https://img.shields.io/github/forks/KamiKeys/Centro-de-Idiomas-San-Martin.svg)](https://github.com/KamiKeys/Centro-de-Idiomas-San-Martin/network)
+[![GitHub release](https://img.shields.io/github/release/ren-mura/Centro-de-Idiomas-San-Martin.svg)]()
+[![GitHub last commit](https://img.shields.io/github/last-commit/ren-mura/Centro-de-Idiomas-San-Martin.svg)]()
+[![GitHub issues](https://img.shields.io/github/issues/ren-mura/Centro-de-Idiomas-San-Martin.svg)]()
+[![GitHub stars](https://img.shields.io/github/stars/ren-mura/Centro-de-Idiomas-San-Martin.svg)]()
+[![GitHub forks](https://img.shields.io/github/forks/ren-mura/Centro-de-Idiomas-San-Martin.svg)](https://github.com/ren-mura/Centro-de-Idiomas-San-Martin/network)
 ## Dependencies
 Library | Homepage
 --- | ---
